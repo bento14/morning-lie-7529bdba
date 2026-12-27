@@ -7,9 +7,9 @@ allows 1-240 UTF-8 characters, one single sentence).
 import os
 
 ENTRY = (
-    "I'll be in bed by ten tonight, I tell myself at 7am after "
-    "snoozing twice, pillow crease still on my cheek, exactly like "
-    "yesterday morning."
+    "Just resting my eyes for one minute, I tell myself, sitting "
+    "on the edge of the bed with one sock on and the other still "
+    "in my hand."
 )
 
 
